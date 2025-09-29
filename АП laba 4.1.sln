@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "АП laba 4.1", "АП laba 4.1\АП laba 4.1.vcxproj", "{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Debug|x64.ActiveCfg = Debug|x64
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Debug|x64.Build.0 = Debug|x64
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Debug|x86.ActiveCfg = Debug|Win32
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Debug|x86.Build.0 = Debug|Win32
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Release|x64.ActiveCfg = Release|x64
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Release|x64.Build.0 = Release|x64
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Release|x86.ActiveCfg = Release|Win32
+		{EBC9FF21-5E37-415D-8C3B-282F634ABCD0}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05D28738-D70E-4702-8C01-0B8E9828DA0C}
+	EndGlobalSection
+EndGlobal
